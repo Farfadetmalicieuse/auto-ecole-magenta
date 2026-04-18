@@ -1,0 +1,309 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&display=swap');
+
+/* COULEURS RÉFÉRENCE : 
+   Bleu primaire : #3fa9f5, #5edfff, #0b1a3a, #4b5dff, #e6f3ff, #6b85a6 
+   Rouge : #e53935
+*/
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', Arial, sans-serif;
+  background: #e6f3ff;
+  color: #232323;
+}
+
+header {
+  background: #fff;
+  box-shadow: 0 3px 18px #0002;
+  margin-bottom: 0;
+  border-bottom: 1px solid #ececec;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 18px;
+  height: 82px;
+}
+.logo {
+  height: 55px;
+  margin: 0 20px 0 2px;
+}
+
+nav ul {
+  display: flex;
+  gap: 26px;
+  margin: 0; padding: 0;
+  list-style: none;
+}
+nav a {
+  color: #e53935;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .01em;
+  text-decoration: none;
+  padding: 10px 10px 8px 10px;
+  border-radius: 4px 4px 0 0;
+  font-size: 1.05em;
+  transition: background 0.20s, color 0.20s, font-size 0.18s;
+  position: relative;
+}
+nav a.active,
+nav a:hover {
+  background: #e53935;
+  color: #fff;
+  font-size: 1.09em;
+}
+
+/* ----- HERO : bannière noire/bleue ----- */
+.hero {
+  width: 100%;
+  min-height: 300px;
+  background: linear-gradient(100deg, #0b1a3a 55%, #3fa9f5 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 38px #0014;
+  position: relative;
+  z-index: 1;
+}
+.hero-content {
+  text-align: center;
+  color: #e6f3ff;
+  padding: 70px 5vw;
+}
+.hero-content h1 {
+  font-size: 2.45em;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 16px;
+  letter-spacing: .01em;
+  color: #fff;
+  text-shadow: 0 2px 16px #0b1a3a50;
+}
+.hero-content h1 span {
+  color: #fff;
+  background: #e53935;
+  padding: 4px 18px 4px 14px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #e5393555;
+  margin-left: 6px;
+}
+.hero-content p {
+  margin-bottom: 28px;
+  color: #e6f3ff;
+  font-size: 1.19em;
+  text-shadow: 0 1px 12px #0b1a3a15;
+}
+.cta-btn {
+  background: #0b1a3a;
+  color: #fff;
+  padding: 13px 36px;
+  font-size: 1.19em;
+  font-weight: bold;
+  border-radius: 38px;
+  text-decoration: none;
+  box-shadow: 0 2px 19px #3fa9f577;
+  display: inline-block;
+  border: none;
+  transition: background .16s, color .16s, box-shadow .10s;
+}
+.cta-btn:hover {
+  background: #3fa9f5;
+  color: #0b1a3a;
+  box-shadow: 0 4px 24px #0b1a3a55;
+}
+
+/* ----- MAIN CONTENT & SECTIONS ----- */
+main {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+section {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #3fa9f511;
+  margin: 46px 0 0 0;
+  padding: 38px 6vw 32px 6vw;
+  position: relative;
+  border-left: 7px solid #3fa9f5;
+}
+
+section h2 {
+  color: #e53935;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  font-weight: 900;
+  letter-spacing: .01em;
+}
+ul, li {
+  color: #222;
+  font-size: 1.05em;
+  margin-bottom: 2px;
+}
+.line-title {
+  display: inline-block;
+  background: #e6f3ff;
+  color: #3fa9f5;
+  padding: 6px 20px 4px 0;
+  border-left: 5px solid #3fa9f5;
+  margin: 38px 0 8px 0;
+  font-weight: 800;
+  font-size: 1.12em;
+  letter-spacing: .03em;
+}
+
+/* ----- CARDS/ FORFAITS ----- */
+.forfaits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+.forfait {
+  background: #f7faff;
+  border: 2px solid #3fa9f5;
+  border-radius: 13px;
+  box-shadow: 0 3px 22px #3fa9f533;
+  min-width: 210px;
+  max-width: 235px;
+  flex-basis: 200px;
+  margin-bottom: 10px;
+  padding: 17px 13px;
+  transition: transform 0.17s, box-shadow 0.11s;
+  position: relative;
+  overflow: hidden;
+}
+.forfait:hover {
+  transform: scale(1.045) translateY(-2px);
+  box-shadow: 0 6px 32px #3fa9f52f;
+  border-color: #e53935;
+}
+.forfait h3 {
+  margin: 0 0 4px 0;
+  color: #4b5dff;
+  font-weight: 900;
+  font-size: 1.06em;
+}
+.prix {
+  color: #e53935;
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-top: 0;
+  margin-bottom: 0.5em;
+}
+.forfait ul {
+  color: #2c3e50;
+  font-size: .99em;
+  margin-bottom: 3px;
+  margin-top: 5px;
+  padding-left: 18px;
+}
+
+/* ----- ALERT INFO ----- */
+.alert {
+  background: #e6f3ff;
+  color: #3fa9f5;
+  border-left: 7px solid #e53935;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1em;
+  margin-top: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 6px #3fa9f533;
+}
+
+/* ---- TARIFS UNITE ----- */
+.tarifs-unite {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 26px 0 0 0;
+  background: transparent;
+  color: #232323;
+}
+.tarifs-unite th, .tarifs-unite td {
+  border: 1px solid #3fa9f5;
+  padding: 8px 8px;
+  text-align: left;
+}
+.tarifs-unite th {
+  background: #e6f3ff;
+  color: #3fa9f5;
+  font-weight: bold;
+}
+.tarifs-unite td {
+  font-size: 0.99em;
+}
+
+/* --- Blocs Atouts etc --- */
+.atouts-bloc {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.atouts-bloc > div {
+  flex: 1 1 200px;
+  background: #e6f3ff;
+  border: 1.5px solid #6b85a6;
+  border-radius: 12px;
+  box-shadow: 0 3px 17px #3fa9f521;
+  margin-bottom: 12px;
+  padding: 18px 18px;
+}
+.atouts-bloc h4 {
+  color: #4b5dff;
+  font-size: 1.09em;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* --- Bloc Contact / bouton --- */
+.contact-list {
+  margin-bottom: 18px;
+  font-size: 1.08em;
+}
+.cta-btn.cta-rouge {
+  background: #e53935;
+  color: #fff;
+  margin-top: 9px;
+  font-size: 1.15em;
+  box-shadow: 0 2px 12px #3fa9f555;
+  border-radius: 30px;
+  padding: 13px 27px;
+  text-align: center;
+  display: inline-block;
+  text-decoration: none;
+  border: none;
+  font-weight: bold;
+  transition: background 0.16s, color 0.16s;
+}
+.cta-btn.cta-rouge:hover {
+  background: #4b5dff;
+  color: #fff;
+}
+a { text-decoration: none; transition: color .18s;}
+a:hover { color: #3fa9f5; }
+strong, b { color: #232323; }
+
+/* Responsive */
+@media (max-width: 1000px) {
+  main { padding: 0 12px; }
+  .hero-content { padding: 60px 3vw; }
+  .atouts-bloc { flex-direction: column; gap: 18px; }
+}
+@media (max-width: 700px) {
+  .forfaits { flex-direction: column; }
+  .navbar { flex-direction: column; height: auto; padding: 8px;}
+  .logo { height: 44px; }
+  section { padding: 24px 2vw 18px 2vw; }
+}
+@media (max-width: 500px) {
+  .navbar { flex-direction: column; height: auto; padding: 6px;}
+  .hero-content h1 { font-size: 1.3em; }
+}
